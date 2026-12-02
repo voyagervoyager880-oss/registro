@@ -12,7 +12,7 @@ class Contactos {
     private $telefono;
     private $email;
     private $estado;
-    private $dui
+    private $dui;
     
     function __construct($id = null, $nombres = null, $apellidos = null, $telefono = null, $email = null, $estado = null, $dui = null){
         $this->id = $id;
