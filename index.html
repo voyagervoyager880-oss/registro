@@ -316,38 +316,41 @@
                         $('#btnFormContacto').prop('disabled', true);
                     }
                 });
-                $('#formContacto').on("submit", function(e){
-                    e.preventDefault();
-                    $.ajax({            
-                        method:"POST",
-                        url: "src/model/ajax/insertContact.php",
-                        data:$('#formContacto').serialize(),
-                        success: function(data){
-                            $.alert({
-                                title: 'Éxito',
-                                content: data,
-                                closeIcon: true,
-                                theme: 'modern',
-                                type: 'blue'
-                            });
-                            $('#formContacto').trigger("reset");
-                            $('#btnFormContacto').prop('disabled', true);
-                        },
-                        error: function(data){
-                            $.alert({
-                                title: 'Error',
-                                content: data,
-                                closeIcon: true,
-                                theme: 'modern',
-                                type: 'red'
-                            });
-                            $('input').each(function(){
-                                $(this).val('');
-                            })
-                            $('#btnFormContacto').prop('disabled', true);
-                        }
-                    });
-                });
+                $('#formContacto').on("submit", function(e) {
+    e.preventDefault();
+
+    // FormData captura TODOS los inputs, incluyendo <input type="file" name="dui-documento">
+    var formData = new FormData(this);
+
+    $.ajax({
+        method: "POST",
+        url: "src/model/ajax/insertContact.php",
+        data: formData,
+        processData: false, // Obligatorio para FormData
+        contentType: false, // Obligatorio para que el navegador ponga el boundary multipart/form-data
+        success: function(data) {
+            $.alert({
+                title: 'Éxito',
+                content: data,
+                closeIcon: true,
+                theme: 'modern',
+                type: 'blue'
+            });
+            $('#formContacto').trigger("reset");
+            $('#btnFormContacto').prop('disabled', true);
+        },
+        error: function(xhr) {
+            $.alert({
+                title: 'Error',
+                content: xhr.responseText || 'Ocurrió un error al procesar la solicitud.',
+                closeIcon: true,
+                theme: 'modern',
+                type: 'red'
+            });
+            $('#btnFormContacto').prop('disabled', false);
+        }
+    });
+});
             });
         </script>
     </body>
