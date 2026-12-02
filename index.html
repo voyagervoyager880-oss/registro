@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="src/img/favicon.png" type="image/x-icon">
+        <title>Educación continua</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+        <link rel="stylesheet" type="text/css" href="src/vendor/slick-1.8.1/slick/slick.css"/>
+        <link rel="stylesheet" href="src/vendor/slick-1.8.1/slick/slick-theme.css">
+        <link rel="stylesheet" href="src/vendor/jquery-confirm-master/css/jquery-confirm.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="src/css/styles.css">
+    </head>
+    <body>
+        <nav id="navbar-Nav" class="navbar fixed-top navbar-expand-lg navbar-dark bg-transparent py-4">
+            <div class="container">
+                <a class="navbar-brand" href="#header">
+                    <img src="src/img/Logo_UGBplus.png" alt="" height="40" class="d-inline-block align-text-top">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <div class="navbar-nav flex-wrap ms-md-auto">
+                        <a class="nav-link" href="#header">Inicio</a>
+                        <a class="nav-link" href="#nosotros">Nosotros</a>
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                        <a class="nav-link" href="#inicio">UGB+</a>
+                        <a id="to-programs" class="nav-link" href="#inicio">Programas</a>
+                        <a class="nav-link cta" href="#contactoAndFooter">Contáctanos</a>
+                    </div>
+                </div>      
+            </div>
+        </nav>
+        <div class="main" data-bs-spy="scroll" data-bs-target="#navbar-Nav" data-bs-smooth-scroll="true" tabindex="0">
+            <section id="header" class="header">
+                <div class="banner">
+                    <div class="container h-100 text-center">
+                        <div class="row h-100 align-items-end">
+                            <div class="col">
+                                <h1 class="lh-1">Oportunidades de aprendizaje <br><span class="text-gradient">a lo largo de la vida</span></h1>
+                                <p class="mb-0">¡Bienvenido/a a UGB PLUS! Si estás buscando mejorar tus habilidades<br>y conocimientos, somos tú opción</p>
+                                <p class="mb-2"><strong>¡Únete a quienes nunca dejan de aprender!</strong></p>
+                                <div class="content-button">
+                                    <button id="btn-to-form" class="btn btn-danger btn-animate">
+                                      <svg width="200" height="45" viewBox="0 0 200 45" class="svg-button">
+                                        <polyline points="199,1 199,44 1,44 1,1 199,1" class="bg-line" />
+                                        <polyline points="199,1 199,44 1,44 1,1 199,1" class="hl-line" />
+                                      </svg>
+                                      Quiero registrarme&nbsp;&nbsp;<img src="src/img/rocket.png" width="18" alt="">
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="nosotros" class="nosotros">
+                <div class="container">
+                    <div class="text-center p-8">
+                        <h2>¿Quiénes somos?</h2>
+                        <p>Desde el 2016 iniciamos con el diseño de ofertas formativas que responden a las necesidades y requerimientos de nuestros socios estratégicos, creando un ambiente de aprendizaje colaborativo a través de tutores, plataformas, recursos y profesores altamente calificados.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="servicios" class="servicios">
+                <div class="container py-5 px-7">
+                    <h2 class="text-center mb-5">Nuestros servicios</h2>
+                    <div class="row">
+                        <div class="col-12 col-md-4 px-3 pb-3">
+                            <h6 class="text-center"><strong>Servicios</strong></h6>
+                            <p class="ms-4"><img src="src/img/seminario.png" width="20" alt=""><span>Seminarios</span></p>
+                            <p class="ms-4"><img src="src/img/taller.png" width="20" alt=""><span>Talleres</span></p>
+                            <p class="ms-4"><img src="src/img/learning.png" width="20" alt=""><span>Cursos</span></p>
+                            <p class="ms-4"><img src="src/img/certificate.png" width="20" alt=""><span>Diplomados</span></p>
+                            <p class="ms-4"><img src="src/img/subvencion.png" width="20" alt=""><span>Programas subvencionados</span></p>
+                        </div>
+                        <div class="col-12 col-md-4 px-3 pb-3">
+                            <h6 class="text-center"><strong>Áreas de formación</strong></h6>
+                            <p class="ms-4"><img src="src/img/technical-support.png" width="20" alt=""><span>Tecnología de la Información y la Comunicación</span></p>
+                            <p class="ms-4"><img src="src/img/gestion-de-proyectos.png" width="20" alt=""><span>Negocios y Administración</span></p>
+                            <p class="ms-4"><img src="src/img/idioma.png" width="20" alt=""><span>Idiomas</span></p>
+                            <p class="ms-4"><img src="src/img/birrete-white.png" width="20" alt=""><span>Educación y Formación Docente</span></p>
+                            <p class="ms-4"><img src="src/img/puesta-en-marcha.png" width="20" alt=""><span>Muchas otras áreas que se ajustan a las necesidades y tendencias</span></p>
+                        </div>
+                        <div class="col-12 col-md-4 px-3 pb-3">
+                            <h6 class="text-center"><strong>Modalidad</strong></h6>
+                            <p class="ms-4"><img src="src/img/pizarra.png" width="20" alt=""><span>Presencial</span></p>
+                            <p class="ms-4"><img src="src/img/aula.png" width="20" alt=""><span>Semipresencial</span></p>
+                            <p class="ms-4"><img src="src/img/conferencia-online.png" width="20" alt=""><span>Virtual</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="overlay"><div class="image-bg"></div></div>
+            </section>
+            <section id="dirigido" class="dirigido">
+                <div class="container-fluid px-5">
+                    <div class="row">
+                        <img data-aos="fade-right" class="img-students" src="src/img/estudiantes.png" alt="">
+                        <div class="offset-lg-3 col-lg-9">
+                            <h2 class="text-center">¿Quiénes se forman con nosotros?</h2>
+                            <div class="row py-6">
+                                <div class="item col-12 col-sm-6 col-md-3 text-center px-3 py-3" data-aos="fade-up" data-aos-delay="0">
+                                    <img src="src/img/graduado.png" width="40" alt="">
+                                    <p class="mb-0">Estudiantes de los diferentes niveles de educación</p>
+                                </div>
+                                <div class="item col-12 col-sm-6 col-md-3 text-center px-3 py-3" data-aos="fade-up" data-aos-delay="50">
+                                    <img src="src/img/profesor.png" width="40" alt="">
+                                    <p class="mb-0">Docentes de los diferentes niveles de educación</p>
+                                </div>
+                                <div class="item col-12 col-sm-6 col-md-3 text-center px-3 py-3" data-aos="fade-up" data-aos-delay="100">
+                                    <img src="src/img/empresa.png" width="40" alt="">
+                                    <p class="mb-0">Empresas y<br>emprendedores</p>
+                                </div>
+                                <div class="item col-12 col-sm-6 col-md-3 text-center px-3 py-3" data-aos="fade-up" data-aos-delay="150">
+                                    <img src="src/img/equipo.png" width="40" alt="">
+                                    <p class="mb-0">Profesionales de las distintas áreas de formación</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="alianzas" class="alianzas py-5">
+                <div class="container px-5">
+                    <div class="row">
+                        <div class="col-12 col-sm-6 col-md-4 px-5">
+                            <img class="img-fluid" src="src/img/xertify.png" alt="">
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 px-5">
+                            <img class="img-fluid" src="src/img/Logo-recla.png" alt="">
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 px-5">
+                            <img class="img-fluid" src="src/img/UGB-CdA.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contactoAndFooter" class="contactoAndFooter">
+                <div id="contacto" class="contacto">
+                    <div class="container">
+                        <h2 class="text-center mt-3">Compártenos tus datos</h2>
+                        <!--p class="text-center"><strong>Compártenos tus datos</strong></p-->
+                        <form id="formContacto">
+                            <div class="row">
+                                <div class="col-12 col-md-6 mb-4">
+                                    <input class="form-control" type="text" name="nombres" placeholder="Nombre/s" required>
+                                </div>
+                                <div class="col-12 col-md-6 mb-4">
+                                    <input class="form-control" type="text" name="apellidos" placeholder="Apellido/s" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-md-6 mb-4">
+                                    <input class="form-control" type="text" name="telefono" placeholder="Teléfono" required>
+                                </div>
+                                <div class="col-12 col-md-6 mb-4">
+                                    <input class="form-control" type="email" name="email" placeholder="Correo electrónico" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-12 col-md-6 mb-4">
+                                    <input class="form-control" type="text" name="dui" placeholder="Numero de DUI" required>
+                                </div>
+                                <div class="col-12 col-md-6 mb-4">
+                                    <label for="archivo-pdf">PDF escaneo DUI anverso y reverso:</label>
+                                    <input class="form-control" type="file" name="dui-documento" accept=".pdf, application/pdf" required>
+                                </div>
+                            </div>
+                            <div class="row mb-4">
+                                <div class="col-12 form-check">
+                                    <input class="form-check-input" type="checkbox" id="checkConfirm">
+                                    <label class="form-check-label" for="checkConfirm">Confirmo que quiero enviar mis datos personales y valido la autenticidad de los mismos para su analisis relacionada a UGBPLUS.</label>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <input type="hidden" name="diplomado" value="dip_ase_tesis_exito">
+                                <button id="btnFormContacto" type="submit" class="btn btn-danger">Enviar</button>
+                            </div>
+                            
+                        </form>
+                    </div>
+                </div>
+                <div class="footer">
+                    <div class="container">
+                        <div class="info-contacto">
+                            <h6 class="text-center">Contactos</h6>
+                            <p class="text-center">Más información sobre programas: 2647-6571</p>
+                            <p class="text-center">Información y soporte Plataforma UGB PLUS: 2647-6572</p>
+                            <p class="text-center">Si eres empresa o deseas alquilar un espacio en UGB: 2645-6510</p>
+                            <p class="text-center">Gerencia de Formación Continua: <a href="mailto:rperera@ugb.edu.sv" target="_blank">rpereira@ugb.edu.sv</a></p>
+                            <p class="text-center">¿Deseas trabajar con nosotros?: <a href="mailto:recltamientoplus@ugb.edu.sv" target="_blank">reclutamientoplus@ugb.edu.sv</a></p>
+                            <p class="text-center mt-2">
+                                <a class="btn-redes pe-1" href="https://wa.me/message/ZFLA4EKZ4HN4M1" target="_blank">
+                                    <img src="src/img/whatsapp.png" width="25px" height="25px" alt="">
+                                </a>
+                                <a class="btn-redes pe-1" href="https://www.facebook.com/ugbpluss" target="_blank">
+                                    <img src="src/img/facebook.png" width="25px" height="25px" alt="">
+                                </a>
+                                <a class="btn-redes pe-1" href="https://www.linkedin.com/company/educaci%C3%B3n-continua-ugb/" target="_blank">
+                                    <img src="src/img/linked.png" width="25px" height="25px" alt="">
+                                </a>
+                                <a class="btn-redes pe-1" href="https://www.instagram.com/ugbplus/" target="_blank">
+                                    <img src="src/img/instagram.png" width="25px" height="25px" alt="">
+                                </a>
+                                <a class="btn-redes pe-1" href="https://x.com/Continua_UGB" target="_blank">
+                                    <img src="src/img/x.png" style="border-radius: 20%;" width="25px" height="25px" alt="">
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <p class="text-center">Copyright © 2026  Universidad Gerardo Barrios - Gerencia de UGB Plus Formación Continua</p>
+                    </div>
+                </div>
+                <div class="overlay-footer"></div>
+            </section>
+        </div>
+        <script src="https://code.jquery.com/jquery-3.6.4.min.js" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+        <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+        <script src="src/vendor/jquery-confirm-master/js/jquery-confirm.js"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script src="src/vendor/rellax.js/rellax.min.js"></script>
+        <script>
+            AOS.init();
+            const elem = document.querySelector('.bg-cta');
+            const topElement = elem.getBoundingClientRect().top;
+            $(document).ready(function(){
+                let hElem = $('.bg-cta').height();
+                $('#checkConfirm').prop('checked', false);
+                $('#btnFormContacto').prop('disabled', true);
+                $(window).scroll(function(){
+                    let scroll = $(window).scrollTop();
+                    let posicion = (scroll * .3);   
+                    let posicionMenosTop = scroll - (topElement - hElem);
+                    console.log("Posicion " + posicionMenosTop);
+                    $('section#header').css({
+                        'background-position': 'center -' + posicion + 'px '
+                    });
+                    $('.bg-cta .bg-cta-rocket').css({
+                        'background-position': 'center -' + (posicionMenosTop * .4) + 'px'
+                    });
+                    $('.bg-cta .bg-cta-nebulosa').css({
+                        'background-position': 'left -' + (posicionMenosTop * .15) + 'px'
+                    });
+                    if (scroll > 300){
+                        $('.navbar').addClass('bg-dark');
+                        $('.navbar').removeClass('bg-transparent');
+                    } else if (scroll <= 380){
+                        $('.navbar').addClass('bg-transparent');
+                        $('.navbar').removeClass('bg-dark');
+                    }
+                });
+                if ($('.navbar-toggler').hasClass('collapsed')){
+                    $('.navbar').addClass('bg-dark');
+                    $('.navbar').removeClass('bg-transparent');
+                } else {
+                    $('.navbar').addClass('bg-transparent');
+                    $('.navbar').removeClass('bg-dark');
+                }
+                $('.navbar-toggler').click(function(){
+                    if ($('.navbar-toggler').hasClass('collapsed')){
+                        $('.navbar').addClass('bg-transparent');
+                        $('.navbar').removeClass('bg-dark');
+                    } else {
+                        $('.navbar').addClass('bg-dark');
+                        $('.navbar').removeClass('bg-transparent');
+                    }
+                });
+                $('#to-programs').click(function(){
+                    $([document.documentElement, document.body]).animate({
+                        scrollTop: $("#programas-activos").offset().top
+                    }, 200);
+                });
+                $('#btn-to-form').click(function(){
+                    $([document.documentElement, document.body]).animate({
+                        scrollTop: $("#contactoAndFooter").offset().top
+                    }, 190);
+                });
+                $('.slick-programas').slick({
+                    slidesToShow: 3,
+                    slidesToScroll: 3,
+                    infinite: false,
+                    dots: true,
+                    responsive: [
+                        {
+                            breakpoint: 1024,
+                            settings: {
+                                slidesToShow: 3
+                            }
+                        },
+                        {
+                            breakpoint: 990,
+                            settings: {
+                                slidesToShow: 2
+                            }
+                        },
+                        {
+                        breakpoint: 480,
+                            settings: {
+                                slidesToShow: 1
+                            }
+                        }
+                    ]
+                });
+                $('#checkConfirm').change(function(){
+                    if ($('#checkConfirm').is(':checked')) {
+                        $('#btnFormContacto').prop('disabled', false);
+                    } else {
+                        $('#btnFormContacto').prop('disabled', true);
+                    }
+                });
+                $('#formContacto').on("submit", function(e){
+                    e.preventDefault();
+                    $.ajax({            
+                        method:"POST",
+                        url: "src/model/ajax/insertContact.php",
+                        data:$('#formContacto').serialize(),
+                        success: function(data){
+                            $.alert({
+                                title: 'Éxito',
+                                content: data,
+                                closeIcon: true,
+                                theme: 'modern',
+                                type: 'blue'
+                            });
+                            $('#formContacto').trigger("reset");
+                            $('#btnFormContacto').prop('disabled', true);
+                        },
+                        error: function(data){
+                            $.alert({
+                                title: 'Error',
+                                content: data,
+                                closeIcon: true,
+                                theme: 'modern',
+                                type: 'red'
+                            });
+                            $('input').each(function(){
+                                $(this).val('');
+                            })
+                            $('#btnFormContacto').prop('disabled', true);
+                        }
+                    });
+                });
+            });
+        </script>
+    </body>
+</html>
