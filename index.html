@@ -125,6 +125,35 @@
                 </div>
             </section>
 
+             <section id="call-to-action" class="call-to-action">
+                <div class="content-cta pb-5">
+                    <div class="container">
+                        <div class="row px-6 py-7">
+                            <div class="col-12 col-md-7" data-aos="fade-right">
+                                <h1>¿Listo/a para llevar tus habilidades al siguiente nivel?</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container content-ugbplus">
+                        <div class="row p-6">
+                            <div class="col-12 col-md-7" data-aos="fade-right">
+                                <h3>Conoce nuestra plataforma UGB+</h3>
+                                <p>Es una plataforma de educación continua virtual que integra una diversidad de cursos innovadores, dirigidos a las diferentes áreas del conocimiento; en UGB+ podrás iniciar tu formación en temas de interés, como: habilidades humanas, habilidades digitales e idiomas.</p>
+                                <a class="btn btn-danger" href="https://plus.ugb.edu.sv/login" target="_blank">Da clic y conócela</a>
+                            </div>
+                            <div class="col-md-5" data-aos="fade-left" data-aos-delay="100">
+                                <img class="img-laptop" src="src/img/laptop.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-cta">
+                        <div class="bg-cta-rocket"></div>
+                        <div class="bg-cta-nebulosa"></div>
+                    </div>
+                </div>
+                <div class="overlay"></div>
+            </section>
+
             <section id="alianzas" class="alianzas py-5">
                 <div class="container px-5">
                     <div class="row">
@@ -231,13 +260,13 @@
             AOS.init();
             const elem = document.querySelector('.bg-cta');
             const topElement = elem.getBoundingClientRect().top;
-            $(document).ready(function(){
+            $(document).ready(function () {
                 let hElem = $('.bg-cta').height();
                 $('#checkConfirm').prop('checked', false);
                 $('#btnFormContacto').prop('disabled', true);
-                $(window).scroll(function(){
+                $(window).scroll(function () {
                     let scroll = $(window).scrollTop();
-                    let posicion = (scroll * .3);   
+                    let posicion = (scroll * .3);
                     let posicionMenosTop = scroll - (topElement - hElem);
                     console.log("Posicion " + posicionMenosTop);
                     $('section#header').css({
@@ -249,23 +278,23 @@
                     $('.bg-cta .bg-cta-nebulosa').css({
                         'background-position': 'left -' + (posicionMenosTop * .15) + 'px'
                     });
-                    if (scroll > 300){
+                    if (scroll > 300) {
                         $('.navbar').addClass('bg-dark');
                         $('.navbar').removeClass('bg-transparent');
-                    } else if (scroll <= 380){
+                    } else if (scroll <= 380) {
                         $('.navbar').addClass('bg-transparent');
                         $('.navbar').removeClass('bg-dark');
                     }
                 });
-                if ($('.navbar-toggler').hasClass('collapsed')){
+                if ($('.navbar-toggler').hasClass('collapsed')) {
                     $('.navbar').addClass('bg-dark');
                     $('.navbar').removeClass('bg-transparent');
                 } else {
                     $('.navbar').addClass('bg-transparent');
                     $('.navbar').removeClass('bg-dark');
                 }
-                $('.navbar-toggler').click(function(){
-                    if ($('.navbar-toggler').hasClass('collapsed')){
+                $('.navbar-toggler').click(function () {
+                    if ($('.navbar-toggler').hasClass('collapsed')) {
                         $('.navbar').addClass('bg-transparent');
                         $('.navbar').removeClass('bg-dark');
                     } else {
@@ -273,12 +302,12 @@
                         $('.navbar').removeClass('bg-transparent');
                     }
                 });
-                $('#to-programs').click(function(){
+                $('#to-programs').click(function () {
                     $([document.documentElement, document.body]).animate({
                         scrollTop: $("#programas-activos").offset().top
                     }, 200);
                 });
-                $('#btn-to-form').click(function(){
+                $('#btn-to-form').click(function () {
                     $([document.documentElement, document.body]).animate({
                         scrollTop: $("#contactoAndFooter").offset().top
                     }, 190);
@@ -302,55 +331,55 @@
                             }
                         },
                         {
-                        breakpoint: 480,
+                            breakpoint: 480,
                             settings: {
                                 slidesToShow: 1
                             }
                         }
                     ]
                 });
-                $('#checkConfirm').change(function(){
+                $('#checkConfirm').change(function () {
                     if ($('#checkConfirm').is(':checked')) {
                         $('#btnFormContacto').prop('disabled', false);
                     } else {
                         $('#btnFormContacto').prop('disabled', true);
                     }
                 });
-                $('#formContacto').on("submit", function(e) {
-    e.preventDefault();
+                $('#formContacto').on("submit", function (e) {
+                    e.preventDefault();
 
-    // FormData captura TODOS los inputs, incluyendo <input type="file" name="dui-documento">
-    var formData = new FormData(this);
+                    // FormData captura TODOS los inputs, incluyendo <input type="file" name="dui-documento">
+                    var formData = new FormData(this);
 
-    $.ajax({
-        method: "POST",
-        url: "src/model/ajax/insertContact.php",
-        data: formData,
-        processData: false, // Obligatorio para FormData
-        contentType: false, // Obligatorio para que el navegador ponga el boundary multipart/form-data
-        success: function(data) {
-            $.alert({
-                title: 'Éxito',
-                content: data,
-                closeIcon: true,
-                theme: 'modern',
-                type: 'blue'
-            });
-            $('#formContacto').trigger("reset");
-            $('#btnFormContacto').prop('disabled', true);
-        },
-        error: function(xhr) {
-            $.alert({
-                title: 'Error',
-                content: xhr.responseText || 'Ocurrió un error al procesar la solicitud.',
-                closeIcon: true,
-                theme: 'modern',
-                type: 'red'
-            });
-            $('#btnFormContacto').prop('disabled', false);
-        }
-    });
-});
+                    $.ajax({
+                        method: "POST",
+                        url: "src/model/ajax/insertContact.php",
+                        data: formData,
+                        processData: false, // Obligatorio para FormData
+                        contentType: false, // Obligatorio para que el navegador ponga el boundary multipart/form-data
+                        success: function (data) {
+                            $.alert({
+                                title: 'Éxito',
+                                content: data,
+                                closeIcon: true,
+                                theme: 'modern',
+                                type: 'blue'
+                            });
+                            $('#formContacto').trigger("reset");
+                            $('#btnFormContacto').prop('disabled', true);
+                        },
+                        error: function (xhr) {
+                            $.alert({
+                                title: 'Error',
+                                content: xhr.responseText || 'Ocurrió un error al procesar la solicitud.',
+                                closeIcon: true,
+                                theme: 'modern',
+                                type: 'red'
+                            });
+                            $('#btnFormContacto').prop('disabled', false);
+                        }
+                    });
+                });
             });
         </script>
     </body>
