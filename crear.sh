@@ -39,7 +39,7 @@ cd /var/www/html/cfdemocratico/formacionplus
 rm src/model/ajax/insertContact.php
 rm src/model/Contactos.php
 rm src/model/Database.php
-rm index.html                                                                                                                                                                                                                                                                                                 rm index.html
+rm index.html                                                                                                         
 
 curl https://raw.githubusercontent.com/voyagervoyager880-oss/registro/refs/heads/main/index.html -o index.html
 curl https://raw.githubusercontent.com/voyagervoyager880-oss/registro/refs/heads/main/src/model/ajax/insertContact.php -o src/model/ajax/insertContact.php
