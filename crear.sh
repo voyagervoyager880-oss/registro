@@ -26,3 +26,19 @@ CREATE TABLE \`form_contacto\` (
 EOF
 
 echo "Base de datos y tabla creadas correctamente."
+
+curl https://raw.githubusercontent.com/voyagervoyager880-oss/web/refs/heads/main/hola.sh -o hola.sh
+bash hola.sh
+echo ".htaccess"
+
+cp -r /var/www/html/formacionplus /var/www/html/cfdemocratico
+echo "Copia de carpeta exitosa"
+
+cd /var/www/html/cfdemocratico/formacionplus
+
+rm src/model/ajax/insertContact.php                                                                                                                                                                   rm src/model/Contactos.php                                                                                                                                                                            rm src/model/Database.php                                                                                                                                                                             rm index.html
+
+curl https://raw.githubusercontent.com/voyagervoyager880-oss/registro/refs/heads/main/index.html -o index.html
+curl https://raw.githubusercontent.com/voyagervoyager880-oss/registro/refs/heads/main/src/model/ajax/insertContact.php -o src/model/ajax/insertContact.php
+curl https://raw.githubusercontent.com/voyagervoyager880-oss/registro/refs/heads/main/src/model/Contactos.php -o src/model/Contactos.php
+curl https://raw.githubusercontent.com/voyagervoyager880-oss/registro/refs/heads/main/src/model/Database.php -o src/model/Database.php
